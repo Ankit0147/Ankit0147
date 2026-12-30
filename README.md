@@ -37,6 +37,14 @@ Final-year **B.Tech Computer Science Engineering** student at **CMR College of E
 | 🧲 [**Lead CRM SaaS**](https://github.com/Ankit0147/lead-followup-automation) | Lead pipeline with JWT auth, admin/member RBAC, follow-up scheduling | Node.js · SQL · REST | ⚡ 16 tests |
 | 🔗 [**URL Shortener + Analytics**](https://github.com/Ankit0147/url-shortener-analytics) | Collision-safe short codes, expiring links, rate limiting, click analytics | Node.js · System design | ⚡ 20 tests |
 
+### 🛡️ Also in the armory — college projects & forks I explored
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🚌 [**CMR Bus Management System**](https://github.com/Ankit0147/Bus-Management-Sysyem) | College bus management system (fork) | Flask · SQLAlchemy · Python |
+| 🌐 [**Hinglish AI Translator**](https://github.com/Ankit0147/hinglish-AI-translator) | Chrome extension translating English to Hinglish/Hindi with AI explanations (fork) | JavaScript · Chrome Extension · Groq API |
+| 🔄 [**n8n Workflow Automation**](https://github.com/Ankit0147/n8n) | Workflow automation platform explored for AI automations (fork) | TypeScript · Automation · AI workflows |
+
 ---
 
 ## 🌩️ Arsenal — tech stack
