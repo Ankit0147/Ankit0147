@@ -33,7 +33,6 @@ Final-year **B.Tech Computer Science Engineering** student at **CMR College of E
 |---|---|---|---|
 | 🤖 [**AI Job Agent**](https://github.com/Ankit0147/ai-job-agent) | Human-in-the-loop job-search agent: explainable JD scoring, agent memory, token-budgeted context, MCP server | Python · SQLite · MCP | ⚡ 43 tests |
 | 📚 [**RAG Knowledge Base**](https://github.com/Ankit0147/rag-knowledge-base) | Document Q&A API with cited answers and labelled retrieval evaluation | FastAPI · TF-IDF · Docker | ⚡ 23 tests · hit-rate@3 18/18 (sample set) |
-| 📄 [**AI Resume Analyzer**](https://github.com/Ankit0147/ai-resume-analyzer) | Resume–JD semantic matching, ATS scoring, skill-gap analysis — [live demo](https://ai-resume-analyzer-ma2rbxzinds54ggha4fpv3.streamlit.app/) | LangChain · ChromaDB · Streamlit | ⚡ Deployed |
 | 🧲 [**Lead CRM SaaS**](https://github.com/Ankit0147/lead-followup-automation) | Lead pipeline with JWT auth, admin/member RBAC, follow-up scheduling | Node.js · SQL · REST | ⚡ 16 tests |
 | 🔗 [**URL Shortener + Analytics**](https://github.com/Ankit0147/url-shortener-analytics) | Collision-safe short codes, expiring links, rate limiting, click analytics | Node.js · System design | ⚡ 20 tests |
 
